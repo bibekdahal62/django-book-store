@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}  {{ title }} {% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/book-form.css' %}">
+{% endblock %}
+
+{% block content %}
+
+{% include 'nav-bar.html' %}
+
+<h1>Update Book</h1>
+
+
+<form action="" method="post">
+    {% csrf_token %}
+    {{ form }}
+    <button>Update</button>
+    <a href="{% url 'book_list' %}"><button type="button" class="cancel-button-au" type="button">Cancel</button></a>
+</form>
+
+
+{% endblock %}

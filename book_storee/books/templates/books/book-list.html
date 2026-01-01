@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+
+{% include 'nav-bar.html' %}
+<h1 class="book-list-h1">{{ title }}</h1>
+
+
+<div class="container-book-list">
+    <table class="book-list">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Published Date</th>
+                <th>Language</th>
+                {% if user.is_staff %}
+                    <th colspan="2">Actions</th>
+                {% endif %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for book in books %}
+            <tr>
+                <td>
+                    <a href="{% url 'book_detail' book.id %}">{{ book.title }}</a>
+                </td>
+                <td>
+                    {{ book.author.name }}
+                </td>
+                <td>
+                    {{ book.published_date }}
+                </td>
+                <td>
+                    {{ book.language }}
+                </td>
+                {% if user.is_staff %}
+                    <td>
+                        <a href="{% url 'edit_book' book.id %}">Update</a>
+                    </td>
+                    <td>
+                        <a href="{% url 'delete_book' book.id %}">Delete</a>
+                    </td>
+                {% endif %}
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% if user.is_staff %}
+        <div class="add-book">
+            <a href="{% url 'add_book' %}"><button type="button" class="add-book-button">Add New Book</button></a>
+        </div>
+    {% endif %}
+
+</div>
+
+{% endblock %}

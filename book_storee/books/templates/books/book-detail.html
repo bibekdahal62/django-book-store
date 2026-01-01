@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %} {{ book.title }} {% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/book-detail.css' %}">
+{% endblock %}
+
+{% block content %}
+
+{% include 'nav-bar.html' %}
+
+<div class="book-details-container">
+
+    <h1 class="book-details-title">The details of {{ book.title }} are:</h1>
+
+    <ul class="book-details-list">
+        <li class="book-details-item"><strong>Title :</strong> {{ book.title }}</li>
+        <li class="book-details-item"><strong>Author :</strong> {{ book.author }}</li>
+        <li class="book-details-item"><strong>Published Date:</strong> {{ book.published_date }}</li>
+        <li class="book-details-item"><strong>Language :</strong> {{ book.language }}</li>
+    </ul>
+
+    <div class="done-button-container">
+        <a href="{% url 'book_list' %}" class="done-button">Done</a>
+    </div>
+
+</div>
+
+{% endblock %}

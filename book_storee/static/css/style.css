@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c3e50;
+}
+
+.container-book-list {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    margin: 3rem auto;
+    max-width: 1200px;
+    transition: box-shadow 0.3s ease;
+}
+
+.container-book-list:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.book-list {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px; /* Adds space between rows */
+    margin: 40px auto 20px auto;
+    font-size: 1rem;
+}
+
+.book-list thead tr {
+    background-color: #3498db;
+    color: white;
+    border-radius: 12px;
+}
+
+.book-list thead tr th {
+    padding: 14px 20px;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    border: none;
+    user-select: none;
+}
+
+.book-list tbody tr {
+    background-color: #f9fbfd;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 8px;
+}
+
+.book-list tbody tr:hover {
+    background-color: #e6f0fb;
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.2);
+}
+
+.book-list tbody tr td {
+    padding: 15px 20px;
+    vertical-align: middle;
+    border: none;
+    text-align: center;
+}
+
+.book-list th,
+.book-list td {
+    text-align: left;
+    border-radius: 8px;
+}
+
+.book-list a {
+    text-decoration: none;
+    color: #2980b9;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.book-list a:hover {
+    color: #1c5980;
+    text-decoration: underline;
+}
+
+.add-book-button,
+.delete-book-button,
+.cancel-button {
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    margin: 10px 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.add-book-button:hover,
+.add-book-button:focus {
+    background-color: #43a047;
+    box-shadow: 0 6px 14px rgba(67, 160, 71, 0.5);
+}
+
+.delete-book-button {
+    background-color: #e74c3c;
+    box-shadow: 0 4px 10px rgba(231, 76, 60, 0.3);
+}
+
+.delete-book-button:hover,
+.delete-book-button:focus {
+    background-color: #c0392b;
+    box-shadow: 0 6px 14px rgba(192, 57, 43, 0.5);
+}
+
+.cancel-button {
+    background-color: #7f8c8d;
+    box-shadow: 0 4px 10px rgba(127, 140, 141, 0.3);
+}
+
+.cancel-button:hover,
+.cancel-button:focus {
+    background-color: #636e72;
+    box-shadow: 0 6px 14px rgba(99, 110, 114, 0.5);
+}
+
+.book-list-h1,
+.delete-book-h1 {
+    text-align: center;
+    margin: 50px 0 30px 0;
+    font-weight: 700;
+    font-size: 2.8rem;
+    color: #34495e;
+}
+
+.add-book,
+.delete-book {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+/* Include some padding around content */
+.content-wrapper-home {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Main heading */
+.main-heading-home {
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 3rem;
+    color: #2c3e50;
+}
+
+/* Paragraph below heading */
+.main-para-home {
+    font-size: 1.25rem;
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    color: #555;
+
+}
+
+
+/* Styling for nav-bar (optional if not styled inside nav-bar.html) */
+/* nav {
+    background-color: #34495e;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    text-align: center;
+    border-radius: 6px;
+}
+
+nav a {
+    color: #ecf0f1;
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #1abc9c;
+} */
+
+
+.nav-bar {
+    background-color: #34495e;
+    display: flex;
+    justify-content: center;   /* Center nav items */
+    align-items: center;
+    gap: 2rem;                 /* Space between links */
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-bar span {
+    color: #ecf0f1;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-right: 1rem;
+}
+
+.nav-bar a {
+    color: #ecf0f1;
+    background-color: #636e72;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-bar a:hover {
+    background-color: #1abc9c;
+    color: #fff;
+}
+
+/* Responsive for small screens */
+@media (max-width: 480px) {
+    .nav-bar {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+    .nav-bar span {
+        margin-right: 0;
+    }
+}
